@@ -17,7 +17,8 @@
 </p>
   
 <p align='center'>
-  <a href="#"><img src="https://github-readme-stats-fast.vercel.app/api?username=iLPdev&theme=blue-green" width="300"></a><a href="#"><img src="https://github-readme-streak-stats.herokuapp.com/?user=iLPdev&theme=blue-green" width="300"></a>
+  <a href="#"><img src="https://github-readme-stats-fast.vercel.app/api?username=iLPdev&theme=blue-green" height="160"></a>
+  <a href="#"><img src="https://github-readme-streak-stats.herokuapp.com/?user=iLPdev&theme=blue-green" height="160"></a>
 </p>
 
 ### 💻 Systems & Stack
@@ -44,7 +45,7 @@
 | **[PRS](https://github.com/iLPdev/prs)** | Procedural Realms Script for Mudlet | [![PRS](https://img.shields.io/github/downloads/iLPdev/prs/total)](https://github.com/iLPdev/prs/releases/latest) |
 | **[Disclaim Archive](https://github.com/iLPdev/disclaim)** | Humboldt County's Furious Alternative Trio | [![disclaim](https://img.shields.io/github/downloads/iLPdev/disclaim/total)](https://github.com/iLPdev/disclaim/releases/latest) |
 
-## 💼 Background & Experience
+### 💼 Background & Experience
 
 <details>
   <summary><b>📜 Certifications & Education</b></summary>
