@@ -90,7 +90,7 @@
   
 - 👨‍💻 **Mudlet Package Developer**\
 📆 2020 - present\
-📍 **NFS**, **discMapper** & **Procedural Realms Script** - NV & OR, USA 
+📍 **NukeFire Script**, **discMapper** & **Procedural Realms Script** - NV & OR, USA 
 
 <img align="right" src="https://img.shields.io/badge/php-%23777BB4.svg?logo=php&logoColor=white" />
 <img align="right" src="https://img.shields.io/badge/html5-E34F26?logo=html5&logoColor=white" />
