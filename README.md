@@ -1,19 +1,18 @@
-# iLP development
-<h4 align='center'>
-  
-```
+```text
 ▪  ▄▄▌   ▄▄▄·    ·▄▄▄▄  ▄▄▄ . ▌ ▐·▄▄▄ .▄▄▌         ▄▄▄·• ▌ ▄ ·. ▄▄▄ . ▐ ▄ ▄▄▄▄▄
 ██ ██•  ▐█ ▄█    ██▪ ██ ▀▄.▀·▪█·█▌▀▄.▀·██•  ▪     ▐█ ▄█·██ ▐███▪▀▄.▀·•█▌▐█•██  
 ▐█·██▪   ██▀·    ▐█· ▐█▌▐▀▀▪▄▐█▐█•▐▀▀▪▄██▪   ▄█▀▄  ██▀·▐█ ▌▐▌▐█·▐▀▀▪▄▐█▐▐▌ ▐█.▪
 ▐█▌▐█▌▐▌▐█▪·•    ██. ██ ▐█▄▄▌ ███ ▐█▄▄▌▐█▌▐▌▐█▌.▐▌▐█▪·•██ ██▌▐█▌▐█▄▄▌██▐█▌ ▐█▌·
 ▀▀▀.▀▀▀ .▀       ▀▀▀▀▀•  ▀▀▀ . ▀   ▀▀▀ .▀▀▀  ▀█▄▀▪.▀   ▀▀  █▪▀▀▀ ▀▀▀ ▀▀ █▪ ▀▀▀ 
 ```
+
 <h2 align='center'>
   Ian
 </h2>
 
 <p align='center'>
   <code>ian@adler:~$ ./whoami</code><br/>
+  <b>sysop // demoscener // inveterate tinkerer</b><br/>
   <i>breaking hardware borders and writing unapproved code since 1984.</i>
 </p>
   
@@ -47,11 +46,11 @@
 
 ### 📦 Featured Projects
 
-| Project | Description | Status / Releases |
-| :--- | :--- | :--- |
-| **NFS (NukeFire Script)** | Modular Cyberpunk GUI Suite & Tactical Engine for Mudlet | ![Status](https://img.shields.io/badge/status-active%20development-blue?style=flat-square) |
-| **[PRS](https://github.com/iLPdev/prs)** | Procedural Realms Script for Mudlet | [![PRS](https://img.shields.io/github/downloads/iLPdev/prs/total?style=flat-square)](https://github.com/iLPdev/prs/releases/latest) |
-| **[Disclaim Archive](https://github.com/iLPdev/disclaim)** | Humboldt County's Furious Alternative Trio | [![disclaim](https://img.shields.io/github/downloads/iLPdev/disclaim/total?style=flat-square)](https://github.com/iLPdev/disclaim/releases/latest) |
+| Project | Description | Stack | Status / Releases |
+| :--- | :--- | :--- | :--- |
+| **NFS (NukeFire Script)** | Modular Cyberpunk GUI Suite & Tactical Engine for Mudlet | <img src="https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white" /> <img src="https://img.shields.io/badge/Mudlet-4.17+-blue?style=flat-square" /> <img src="https://img.shields.io/badge/OOP-Triggers-darkblue?style=flat-square" /> | ![Status](https://img.shields.io/badge/status-active%20development-blue?style=flat-square) |
+| **[PRS](https://github.com/iLPdev/prs)** | Procedural Realms Script for Mudlet | <img src="https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white" /> <img src="https://img.shields.io/badge/JSON-Storage-orange?style=flat-square" /> <img src="https://img.shields.io/badge/GUI-HUD-purple?style=flat-square" /> | [![PRS](https://img.shields.io/github/downloads/iLPdev/prs/total?style=flat-square)](https://github.com/iLPdev/prs/releases/latest) |
+| **[Disclaim Archive](https://github.com/iLPdev/disclaim)** | Humboldt County's Furious Alternative Trio | <img src="https://img.shields.io/badge/FLAC-Archive-lightgrey?style=flat-square" /> <img src="https://img.shields.io/badge/Master-Audio-darkred?style=flat-square" /> | [![disclaim](https://img.shields.io/github/downloads/iLPdev/disclaim/total?style=flat-square)](https://github.com/iLPdev/disclaim/releases/latest) |
 
 ### 💼 Background & Experience
 
@@ -72,37 +71,41 @@
   <summary><b>🛠️ Experience</b></summary>
   <br/>
 
-<img align="right" src="https://img.shields.io/badge/php-%23777BB4.svg?logo=php&logoColor=white" />
-<img align="right" src="https://img.shields.io/badge/html5-E34F26?logo=html5&logoColor=white" />
-<img align="right" src="https://img.shields.io/badge/css3-1572B6?logo=css3&logoColor=white" />
+<img align="right" src="https://img.shields.io/badge/php-%23777BB4.svg?style=flat-square&logo=php&logoColor=white" />
+<img align="right" src="https://img.shields.io/badge/html5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+<img align="right" src="https://img.shields.io/badge/css3-1572B6?style=flat-square&logo=css3&logoColor=white" />
 
 - 👨‍💻 **Wordpress Astra Developer**\
 📆 2020 - present\
-📍 **iLP development** - NV & OR, USA
+📍 **iLP development** - NV & OR, USA\
+*Custom child theme architecture, PHP OOP template hooks, schema/rich snippet infrastructure, headless REST endpoints, and Core Web Vitals performance tuning.*
 
-<img align="right" src="https://img.shields.io/badge/lua-%232C2D72.svg?logo=lua&logoColor=white" />
+<img align="right" src="https://img.shields.io/badge/lua-%232C2D72.svg?style=flat-square&logo=lua&logoColor=white" />
   
 - 👨‍💻 **Mudlet Package Developer**\
 📆 2020 - present\
-📍 **NukeFire Script**, **discMapper** & **Procedural Realms Script** - NV & OR, USA 
+📍 **NukeFire Script**, **discMapper** & **Procedural Realms Script** - NV & OR, USA\
+*Event-driven Lua framework development: asynchronous trigger engines, Geyser dynamic GUI layouts, ANSI color parsers, custom 2D/3D mapper telemetry, and automated combat HUDs.*
 
-<img align="right" src="https://img.shields.io/badge/php-%23777BB4.svg?logo=php&logoColor=white" />
-<img align="right" src="https://img.shields.io/badge/html5-E34F26?logo=html5&logoColor=white" />
-<img align="right" src="https://img.shields.io/badge/css3-1572B6?logo=css3&logoColor=white" />
+<img align="right" src="https://img.shields.io/badge/php-%23777BB4.svg?style=flat-square&logo=php&logoColor=white" />
+<img align="right" src="https://img.shields.io/badge/html5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+<img align="right" src="https://img.shields.io/badge/css3-1572B6?style=flat-square&logo=css3&logoColor=white" />
  
 - 👨‍💻 **Wordpress Genesis Developer**\
 📆 2013 - 2020\
-📍 **iLP development** - NV, USA
+📍 **iLP development** - NV, USA\
+*Custom Genesis framework hooks & filters architecture, responsive layout engineering, dynamic widget logic, and MySQL query optimization.*
   
-<img align="right" src="https://img.shields.io/badge/php-%23777BB4.svg?logo=php&logoColor=white" />
-<img align="right" src="https://img.shields.io/badge/html5-E34F26?logo=html5&logoColor=white" />
-<img align="right" src="https://img.shields.io/badge/css3-1572B6?logo=css3&logoColor=white" />
-<img align="right" src="https://img.shields.io/badge/bootstrap-563D7C?logo=bootstrap&logoColor=white" />  
-<img align="right" src="https://img.shields.io/badge/jquery-%230769AD.svg?logo=jquery&logoColor=white" />
+<img align="right" src="https://img.shields.io/badge/php-%23777BB4.svg?style=flat-square&logo=php&logoColor=white" />
+<img align="right" src="https://img.shields.io/badge/html5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+<img align="right" src="https://img.shields.io/badge/css3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+<img align="right" src="https://img.shields.io/badge/bootstrap-563D7C?style=flat-square&logo=bootstrap&logoColor=white" />  
+<img align="right" src="https://img.shields.io/badge/jquery-%230769AD.svg?style=flat-square&logo=jquery&logoColor=white" />
   
 - 👨‍💻 **concrete5 Developer**\
 📆 2010 - 2013\
-📍 **iLP development** - NV, USA
+📍 **iLP development** - NV, USA\
+*MVC architecture, custom block types & dashboard controllers, database schema abstraction, and server-level caching layers.*
   
 <img align="right" src="https://img.shields.io/badge/IRC-DALnet%20%7C%20IRC_Highway-blue.svg?style=flat-square" />
 <img align="right" src="https://img.shields.io/badge/Eggdrop-Tcl-purple.svg?style=flat-square" />
@@ -121,24 +124,26 @@
 📆 1999 - 2000\
 📍 **Human Computer** - CA, USA
 
-<img align="right" src="https://img.shields.io/badge/php-%23777BB4.svg?logo=php&logoColor=white" />
-<img align="right" src="https://img.shields.io/badge/html4-E34F26?logo=html4&logoColor=white" />
-<img align="right" src="https://img.shields.io/badge/css2-1572B6?logo=css2&logoColor=white" />
-<img align="right" src="https://img.shields.io/badge/SQL%20Server-CC2927?logo=microsoft-sql-server&logoColor=white" />
-<img align="right" src="https://img.shields.io/badge/RedHat-294172?logo=redhat&logoColor=white" />
+<img align="right" src="https://img.shields.io/badge/php-%23777BB4.svg?style=flat-square&logo=php&logoColor=white" />
+<img align="right" src="https://img.shields.io/badge/html4-E34F26?style=flat-square&logo=html4&logoColor=white" />
+<img align="right" src="https://img.shields.io/badge/css2-1572B6?style=flat-square&logo=css2&logoColor=white" />
+<img align="right" src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white" />
+<img align="right" src="https://img.shields.io/badge/RedHat-294172?style=flat-square&logo=redhat&logoColor=white" />
 <img align="right" src="https://img.shields.io/badge/Dial--Up-56k_V.90-darkgreen.svg?style=flat-square" />
   
 - 👨‍💻 **Administrator**\
 📆 1998 - 1999\
-📍 **InlandData ISP** - CA, USA
+📍 **InlandData ISP** - CA, USA\
+*Red Hat Linux server administration, Apache, BIND DNS, Sendmail/POP3, MS SQL Server integration, and 56k dial-in access server terminal maintenance.*
   
-<img align="right" src="https://img.shields.io/badge/intel-pentium.svg?logo=intel&logoColor=white" />
-<img align="right" src="https://img.shields.io/badge/Windows%2098-E34F26?logo=windows95&logoColor=white" />
-<img align="right" src="https://img.shields.io/badge/Windows%2095-008484?logo=windows95&logoColor=white" />
+<img align="right" src="https://img.shields.io/badge/intel-pentium.svg?style=flat-square&logo=intel&logoColor=white" />
+<img align="right" src="https://img.shields.io/badge/Windows%2098-E34F26?style=flat-square&logo=windows95&logoColor=white" />
+<img align="right" src="https://img.shields.io/badge/Windows%2095-008484?style=flat-square&logo=windows95&logoColor=white" />
   
 - 👨‍💻 **Computer Technician**\
 📆 1997 - 1999\
-📍 **Human Computer** - CA, USA
+📍 **Human Computer** - CA, USA\
+*Component-level hardware diagnostics, custom PC architecture, BIOS tuning, IRQ/DMA conflict resolution, and operating system deployments.*
 
 <img align="right" src="https://img.shields.io/badge/Modem-28.8k_V.34_%E2%9E%94_33.6k-yellow.svg?style=flat-square" />
 <img align="right" src="https://img.shields.io/badge/ANSI.SYS-BBS-blue.svg?style=flat-square" />
@@ -203,9 +208,10 @@
 
 ---
 
-```
+```text
 +++ATH0
-NO CARRIER
+0 / OK
+NO CARRIER (00:42:15 CONNECT TIME)
 ```
 
 <p align="center">
