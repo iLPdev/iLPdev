@@ -36,20 +36,26 @@
 - 🤖 **Private Homelab Systems** — Tailscale mesh architecture, local model serving (Ollama/Open WebUI), and agentic workflows (Hermes Agent).
 - 🌱 **Systems Architecture** — Modern Python systems programming and agentic AI pipelines.
 
-### 📫 Reach Out
-- Email: [ian@ilpdev.com](mailto:ian@ilpdev.com)
+### 📦 Featured Projects
 
-<details>
-  <summary>📃 IT Resume</summary>
+| Project | Description | Releases |
+| :--- | :--- | :--- |
+| **[NFS](https://github.com/iLPdev/nfs)** | Modular Cyberpunk GUI Suite & Tactical Engine for Mudlet | [![NFS](https://img.shields.io/github/downloads/iLPdev/nfs/total)](https://github.com/iLPdev/nfs/releases/latest) |
+| **[PRS](https://github.com/iLPdev/prs)** | Procedural Realms Script for Mudlet | [![PRS](https://img.shields.io/github/downloads/iLPdev/prs/total)](https://github.com/iLPdev/prs/releases/latest) |
+| **[Disclaim Archive](https://github.com/iLPdev/disclaim)** | Humboldt County's Furious Alternative Trio | [![disclaim](https://img.shields.io/github/downloads/iLPdev/disclaim/total)](https://github.com/iLPdev/disclaim/releases/latest) |
 
+## 💼 Background & Experience
 
-## Education
+### 📜 Certifications & Education
 
+<img align="right" src="https://img.shields.io/badge/CompTIA-A%2B-red?style=flat-square&logo=comptia&logoColor=white" />
+
+- 📜 **CompTIA A+ Certified Technician**
 - 📖 **CIS Coursework**\
 📆 1994 - 1995\
 📍 **Humboldt State University** - Arcata, CA, USA
 
-## Experience
+### 🛠️ Experience
 
 <img align="right" src="https://img.shields.io/badge/php-%23777BB4.svg?logo=php&logoColor=white" />
 <img align="right" src="https://img.shields.io/badge/html5-E34F26?logo=html5&logoColor=white" />
@@ -156,22 +162,11 @@
 
 -->
 
-</details>
+---
 
-<details>
-  <summary>📦 Projects</summary>
-  
-  
-
-| Name                 | Description                                          | Download |
-| -------------------- | ---------------------------------------------------- | -------- |
-| [NFS](https://github.com/iLPdev/nfs) | Modular Cyberpunk GUI Suite & Tactical Engine for Mudlet | [![NFS](https://img.shields.io/github/downloads/iLPdev/nfs/total)](https://github.com/iLPdev/nfs/releases/latest) |
-| [PRS](https://github.com/iLPdev/prs) | Procedural Realms Script for Mudlet  |  [![PRS](https://img.shields.io/github/downloads/iLPdev/prs/total)](https://github.com/iLPdev/prs/releases/latest) |
-| [Disclaim Archive](https://github.com/iLPdev/disclaim) | Humboldt County's Furious Alternative Trio  |  [![disclaim](https://img.shields.io/github/downloads/iLPdev/disclaim/total)](https://github.com/iLPdev/disclaim/releases/latest) |  
-
-<!-- | Content Cell         | Content Cell                                       | link | -->
-  
-</details>
+<p align="center">
+  📫 <b>Reach Out:</b> <a href="mailto:ian@ilpdev.com">ian@ilpdev.com</a>
+</p>
   
 
 <!--
