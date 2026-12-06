@@ -126,6 +126,7 @@
 <img align="right" src="https://img.shields.io/badge/css2-1572B6?logo=css2&logoColor=white" />
 <img align="right" src="https://img.shields.io/badge/SQL%20Server-CC2927?logo=microsoft-sql-server&logoColor=white" />
 <img align="right" src="https://img.shields.io/badge/RedHat-294172?logo=redhat&logoColor=white" />
+<img align="right" src="https://img.shields.io/badge/Dial--Up-56k_V.90-darkgreen.svg?style=flat-square" />
   
 - 👨‍💻 **Administrator**\
 📆 1998 - 1999\
@@ -139,7 +140,7 @@
 📆 1997 - 1999\
 📍 **Human Computer** - CA, USA
 
-<img align="right" src="https://img.shields.io/badge/Modem-14.4k_Baud-yellow.svg?style=flat-square" />
+<img align="right" src="https://img.shields.io/badge/Modem-28.8k_V.34_%E2%9E%94_33.6k-yellow.svg?style=flat-square" />
 <img align="right" src="https://img.shields.io/badge/ANSI.SYS-BBS-blue.svg?style=flat-square" />
 
 - 👨‍💻 **SysOp**\
@@ -153,7 +154,7 @@
 📆 1991 - 1993\
 📍 **LAVAtech** - EFnet, IRC
   
-<img align="right" src="https://img.shields.io/badge/Modem-2400_Baud-yellow.svg?style=flat-square" />
+<img align="right" src="https://img.shields.io/badge/Modem-300_%E2%9E%94_2400_Baud-yellow.svg?style=flat-square" />
 <img align="right" src="https://img.shields.io/badge/PSTN-Dial--Up-darkgreen.svg?style=flat-square" />
 
 - 👨‍💻 **SysOp**\
