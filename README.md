@@ -31,7 +31,7 @@
 | **Languages & Tools** | <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white" /> <img src="https://img.shields.io/badge/Technical%20SEO-34A853?style=flat-square&logo=google&logoColor=white" /> <img src="https://img.shields.io/badge/Mudlet-4.17+-blue?style=flat-square" /> <img src="https://img.shields.io/badge/Obsidian-483699?style=flat-square&logo=obsidian&logoColor=white" /> <img src="https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=flat-square&logo=visual%20studio%20code&logoColor=white" /> |
 
 ### 🔭 Current Work & Focus
-- 🔭 **[NFS (NukeFire Script)](https://github.com/iLPdev/nfs)** — Modular cyberpunk GUI suite & tactical engine for Mudlet.
+- 🔭 **NFS (NukeFire Script)** — Modular cyberpunk GUI suite & tactical engine for Mudlet.
 - 🧠 **Clinical Compiler** — Zero-cloud, air-gapped local LLM compiler and offline RAG architecture built on encrypted bare metal for privacy-first sensitive document processing.
 - 🔍 **Technical & Local SEO** — Programmatic crawler automation, Moz/NAP verification engines, and structured data validation.
 - 🤖 **Private Homelab Systems** — Tailscale mesh architecture, local model serving (Ollama/Open WebUI), and agentic workflows (Hermes Agent).
@@ -39,11 +39,11 @@
 
 ### 📦 Featured Projects
 
-| Project | Description | Releases |
+| Project | Description | Status / Releases |
 | :--- | :--- | :--- |
-| **[NFS](https://github.com/iLPdev/nfs)** | Modular Cyberpunk GUI Suite & Tactical Engine for Mudlet | [![NFS](https://img.shields.io/github/downloads/iLPdev/nfs/total)](https://github.com/iLPdev/nfs/releases/latest) |
-| **[PRS](https://github.com/iLPdev/prs)** | Procedural Realms Script for Mudlet | [![PRS](https://img.shields.io/github/downloads/iLPdev/prs/total)](https://github.com/iLPdev/prs/releases/latest) |
-| **[Disclaim Archive](https://github.com/iLPdev/disclaim)** | Humboldt County's Furious Alternative Trio | [![disclaim](https://img.shields.io/github/downloads/iLPdev/disclaim/total)](https://github.com/iLPdev/disclaim/releases/latest) |
+| **NFS (NukeFire Script)** | Modular Cyberpunk GUI Suite & Tactical Engine for Mudlet | ![Status](https://img.shields.io/badge/status-active%20development-blue?style=flat-square) |
+| **[PRS](https://github.com/iLPdev/prs)** | Procedural Realms Script for Mudlet | [![PRS](https://img.shields.io/github/downloads/iLPdev/prs/total?style=flat-square)](https://github.com/iLPdev/prs/releases/latest) |
+| **[Disclaim Archive](https://github.com/iLPdev/disclaim)** | Humboldt County's Furious Alternative Trio | [![disclaim](https://img.shields.io/github/downloads/iLPdev/disclaim/total?style=flat-square)](https://github.com/iLPdev/disclaim/releases/latest) |
 
 ### 💼 Background & Experience
 
