@@ -54,7 +54,7 @@
   
 <p align='center'>
   🔭 I’m currently working on <a href="https://github.com/iLPdev/nfs"><b>NFS (NukeFire Script)</b></a> — modular cyberpunk GUI suite & tactical engine for Mudlet.<br/>
-  🧠 Engineering the <b>Clinical Compiler</b> — privacy-preserving, air-gapped local RAG & diagnostic schema mapping pipeline (DSM-5-TR / PDM-3) on encrypted bare metal.<br/>
+  🧠 Engineering the <b>Clinical Compiler</b> — military-grade, air-gapped local LLM clinical documentation architecture built on encrypted bare metal with best-in-class ethics.<br/>
   🔍 Developing programmatic <b>Technical & Local SEO</b> tooling — crawler automation, Moz/NAP verification engines, and structured data validation.<br/>
   🤖 Orchestrating private homelab automation, agentic workflows, and local LLM infrastructure.
 </p>
