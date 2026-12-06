@@ -12,6 +12,8 @@ from scripts.update_profile import (
     format_event,
     filter_and_format_events,
     update_readme_content,
+    get_local_repo_events,
+    parse_existing_private_activity,
 )
 
 
@@ -108,6 +110,35 @@ Old stale content
         self.assertIn(new_activity_md, updated)
         self.assertNotIn("Old stale content", updated)
         self.assertIn("### Next Section", updated)
+
+    def test_format_event_private_repo(self):
+        event = {
+            "type": "PushEvent",
+            "repo": {"name": "iLPdev/nfs", "display_name": "NFS (NukeFire Script)"},
+            "payload": {"ref": "refs/heads/main"},
+            "created_at": "2026-12-03T10:42:00-08:00",
+            "is_private": True,
+        }
+        bullet = format_event(event)
+        self.assertEqual(bullet, "- 🔨 Pushed to **NFS (NukeFire Script)** (`main`) — *2026-12-03*")
+        self.assertNotIn("https://github.com/iLPdev/nfs", bullet)
+
+    def test_get_local_repo_events_nonexistent_dir(self):
+        events = get_local_repo_events("/nonexistent/directory/that/does/not/exist")
+        self.assertEqual(events, [])
+
+    def test_parse_existing_private_activity(self):
+        readme_content = """### ⚡ Recent Activity
+<!-- RECENT_ACTIVITY:START -->
+- 🔨 Pushed to [`iLPdev/iLPdev`](https://github.com/iLPdev/iLPdev) (`master`) — *2026-12-06*
+- 🔨 Pushed to **NFS (NukeFire Script)** (`main`) — *2026-12-03*
+- 🔀 Reopened PR [`PR #151`](https://github.com/iLPdev/prs) in [`iLPdev/prs`](https://github.com/iLPdev/prs) — *2026-11-30*
+<!-- RECENT_ACTIVITY:END -->"""
+        private_events = parse_existing_private_activity(readme_content)
+        self.assertEqual(len(private_events), 1)
+        self.assertEqual(private_events[0]["repo"]["display_name"], "NFS (NukeFire Script)")
+        self.assertEqual(private_events[0]["created_at"][:10], "2026-12-03")
+        self.assertTrue(private_events[0]["is_private"])
 
 
 if __name__ == "__main__":

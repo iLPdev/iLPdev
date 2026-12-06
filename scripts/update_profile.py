@@ -14,6 +14,7 @@ from datetime import datetime
 import json
 import os
 import re
+import subprocess
 import sys
 import urllib.error
 import urllib.request
@@ -267,18 +268,22 @@ def generate_streak_svg(streak_data):
 
 def format_event(event):
     """
-    Formats a single GitHub public event into a clean markdown bullet.
+    Formats a single GitHub public event or private repo commit into a clean markdown bullet.
     """
     event_type = event.get("type", "")
     repo = event.get("repo", {})
     repo_name = repo.get("name", "")
+    display_name = repo.get("display_name", repo_name)
     repo_url = f"https://github.com/{repo_name}"
     created_at = event.get("created_at", "").split("T")[0]
     payload = event.get("payload", {})
+    is_private = event.get("is_private", False)
 
     if event_type == "PushEvent":
         ref = payload.get("ref", "").replace("refs/heads/", "")
         branch_desc = f" (`{ref}`)" if ref else ""
+        if is_private:
+            return f"- 🔨 Pushed to **{display_name}**{branch_desc} — *{created_at}*"
         return f"- 🔨 Pushed to [`{repo_name}`]({repo_url}){branch_desc} — *{created_at}*"
 
     elif event_type == "ReleaseEvent":
@@ -351,6 +356,65 @@ def update_readme_content(original_readme, new_activity_md):
     return original_readme
 
 
+def get_local_repo_events(repo_path, repo_name="iLPdev/nfs", display_name="NFS (NukeFire Script)", max_events=5):
+    """
+    Reads recent git commit history from a local git repository.
+    Returns synthetic events compatible with format_event().
+    """
+    if not repo_path or not os.path.isdir(os.path.join(repo_path, ".git")):
+        return []
+
+    try:
+        cmd = ["git", "-C", repo_path, "log", f"-{max_events}", "--format=%H|%aI|%s"]
+        res = subprocess.run(cmd, capture_output=True, text=True, check=True)
+        events = []
+        for line in res.stdout.strip().splitlines():
+            if not line:
+                continue
+            parts = line.split("|", 2)
+            if len(parts) >= 2:
+                iso_date = parts[1]
+                events.append({
+                    "type": "PushEvent",
+                    "repo": {"name": repo_name, "display_name": display_name},
+                    "payload": {"ref": "refs/heads/main"},
+                    "created_at": iso_date,
+                    "is_private": True,
+                })
+        return events
+    except Exception as e:
+        print(f"[WARN] Failed to read local git events from {repo_path}: {e}", file=sys.stderr)
+        return []
+
+
+def parse_existing_private_activity(readme_content):
+    """
+    Extracts existing private activity bullets (e.g. NFS) from README.md
+    so they aren't lost in cloud environments where the local repo clone isn't available.
+    """
+    pattern = r"<!-- RECENT_ACTIVITY:START -->(.*?)<!-- RECENT_ACTIVITY:END -->"
+    match = re.search(pattern, readme_content, flags=re.DOTALL)
+    if not match:
+        return []
+
+    private_events = []
+    for line in match.group(1).strip().splitlines():
+        line = line.strip()
+        m = re.match(r"-\s*🔨\s*Pushed to \*\*(.+?)\*\*(?:\s*\(`(.+?)`\))?\s*—\s*\*([0-9]{4}-[0-9]{2}-[0-9]{2})\*", line)
+        if m:
+            display_name = m.group(1)
+            branch = m.group(2) or "main"
+            date_str = m.group(3)
+            private_events.append({
+                "type": "PushEvent",
+                "repo": {"name": "iLPdev/nfs", "display_name": display_name},
+                "payload": {"ref": f"refs/heads/{branch}"},
+                "created_at": f"{date_str}T12:00:00Z",
+                "is_private": True,
+            })
+    return private_events
+
+
 def fetch_remote_svg(url):
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"})
     try:
@@ -417,11 +481,28 @@ def run(username=DEFAULT_USER):
         f.write(streak_svg)
     print(f"[SUCCESS] Wrote streak card to {streak_path}")
 
-    # 2. Option B: Recent public activity
+    # 2. Option B: Recent public and local private activity
     print(f"[INFO] Fetching public events for {username}...")
     events = fetch_json(f"https://api.github.com/users/{username}/events/public?per_page=30", token=token) or []
+
+    # Ingest local private NFS events if directory exists
+    nfs_dir = os.environ.get("NFS_REPO_PATH", "/home/ian/hermes-projects/nfs")
+    local_nfs_events = get_local_repo_events(nfs_dir, repo_name="iLPdev/nfs", display_name="NFS (NukeFire Script)")
+
+    if local_nfs_events:
+        print(f"[INFO] Ingested {len(local_nfs_events)} commit event(s) from local NFS repo.")
+        events.extend(local_nfs_events)
+    elif os.path.exists(readme_path):
+        # Preserve existing private events from README if local clone not present (e.g. CI)
+        with open(readme_path, "r", encoding="utf-8") as f:
+            existing_readme = f.read()
+        cached_private = parse_existing_private_activity(existing_readme)
+        if cached_private:
+            print(f"[INFO] Preserved {len(cached_private)} private activity event(s) from existing README.")
+            events.extend(cached_private)
+
     bullets = filter_and_format_events(events, limit=5)
-    activity_md = "\n".join(bullets) if bullets else "- *No recent public activity recorded.*"
+    activity_md = "\n".join(bullets) if bullets else "- *No recent activity recorded.*"
 
     if os.path.exists(readme_path):
         with open(readme_path, "r", encoding="utf-8") as f:
