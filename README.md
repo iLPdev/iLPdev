@@ -17,7 +17,7 @@
 </p>
   
 <p align='center'>
-  <a href="#"><img src="https://github-readme-stats.vercel.app/api?username=iLPdev&theme=blue-green" width="300"></a><a href="#"><img src="https://github-readme-streak-stats.herokuapp.com/?user=iLPdev&theme=blue-green" width="300"></a>
+  <a href="#"><img src="https://github-readme-stats-fast.vercel.app/api?username=iLPdev&theme=blue-green" width="300"></a><a href="#"><img src="https://github-readme-streak-stats.herokuapp.com/?user=iLPdev&theme=blue-green" width="300"></a>
 </p>
 
 <h2 align='center'>
@@ -44,6 +44,7 @@
   <p align='center'>
     <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
     <img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white" />
+    <img src="https://img.shields.io/badge/Technical%20SEO-34A853?style=for-the-badge&logo=google&logoColor=white" />
     <img src="https://img.shields.io/badge/Mudlet-4.17+-blue?style=for-the-badge" />
     <img src="https://img.shields.io/badge/Obsidian-483699?style=for-the-badge&logo=obsidian&logoColor=white" />
     <img src="https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" />
@@ -53,7 +54,9 @@
   
 <p align='center'>
   🔭 I’m currently working on <a href="https://github.com/iLPdev/nfs"><b>NFS (NukeFire Script)</b></a> — modular cyberpunk GUI suite & tactical engine for Mudlet.<br/>
-  🤖 Developing & orchestrating local AI systems, homelab automation, and private LLM infrastructure.
+  🧠 Engineering the <b>Clinical Compiler</b> — privacy-preserving, air-gapped local RAG & diagnostic schema mapping pipeline (DSM-5-TR / PDM-3) on encrypted bare metal.<br/>
+  🔍 Developing programmatic <b>Technical & Local SEO</b> tooling — crawler automation, Moz/NAP verification engines, and structured data validation.<br/>
+  🤖 Orchestrating private homelab automation, agentic workflows, and local LLM infrastructure.
 </p>
 <p align='center'>
   🌱 Exploring modern Python systems architecture and agentic AI pipelines.
