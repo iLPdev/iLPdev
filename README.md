@@ -46,7 +46,9 @@
 
 ## 💼 Background & Experience
 
-### 📜 Certifications & Education
+<details>
+  <summary><b>📜 Certifications & Education</b></summary>
+  <br/>
 
 <img align="right" src="https://img.shields.io/badge/CompTIA-A%2B-red?style=flat-square&logo=comptia&logoColor=white" />
 
@@ -55,7 +57,11 @@
 📆 1994 - 1995\
 📍 **Humboldt State University** - Arcata, CA, USA
 
-### 🛠️ Experience
+</details>
+
+<details>
+  <summary><b>🛠️ Experience</b></summary>
+  <br/>
 
 <img align="right" src="https://img.shields.io/badge/php-%23777BB4.svg?logo=php&logoColor=white" />
 <img align="right" src="https://img.shields.io/badge/html5-E34F26?logo=html5&logoColor=white" />
@@ -131,13 +137,20 @@
 📆 1985 - 1989\
 📍 **Warez 'R' Us BBS** - CA, USA
 
-## Affiliations
-  <a href="https://csdb.dk/scener/?id=6878">CSDb Profile</a>
+</details>
+
+<details>
+  <summary><b>🌐 Affiliations</b></summary>
+  <br/>
+
+<a href="https://csdb.dk/scener/?id=6878">CSDb Profile</a>
   
 - **HBO Original Series** (HOS)
 - **The Eternal Force** (TEF)
 - **Weird Hell-Bent Operators** (WHO)
 - **World Pirate Leaque** (WPL)
+
+</details>
   
 <!--## Skills
 
