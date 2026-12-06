@@ -22,29 +22,42 @@
 
 <h2 align='center'>
 
-  💻 My Workspace<br/><br/>
-  <img src="https://img.shields.io/badge/Kubuntu-0078D6?style=for-the-badge&logo=kubuntu&logoColor=white" />
-  <img src="https://img.shields.io/badge/intel-core%20i7%207th-%230071C5.svg?&style=for-the-badge&logo=intel&logoColor=white" />
-  <img src="https://img.shields.io/badge/RAM-16GB-%230071C5.svg?&style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Lenovo%20X1%20Carbon-0078D6?style=for-the-badge&logo=lenovo&logoColor=white" />
+  💻 My Workspace & Systems<br/><br/>
+  <img src="https://img.shields.io/badge/Adler-Kubuntu-0078D6?style=for-the-badge&logo=kubuntu&logoColor=white" />
+  <img src="https://img.shields.io/badge/Intel%20Core%20i9--14900F-0071C5?style=for-the-badge&logo=intel&logoColor=white" />
+  <img src="https://img.shields.io/badge/RAM-32GB-0071C5?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RTX%205070%20Ti%20(16GB)-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />
   
   <p align='center'>
+    <img src="https://img.shields.io/badge/ThinkPad%20X1%20Carbon-Kubuntu-E95420?style=for-the-badge&logo=lenovo&logoColor=white" />
+    <img src="https://img.shields.io/badge/Surface%20Pro%20(bion)-Windows%2011-0078D4?style=for-the-badge&logo=windows11&logoColor=white" />
+  </p>
+
+  <p align='center'>
+    <img src="https://img.shields.io/badge/Open%20WebUI-D97706?style=for-the-badge&logo=openai&logoColor=white" />
+    <img src="https://img.shields.io/badge/Ollama-black?style=for-the-badge&logo=ollama&logoColor=white" />
+    <img src="https://img.shields.io/badge/Hermes%20Agent-4B0082?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+    <img src="https://img.shields.io/badge/Tailscale-24292E?style=for-the-badge&logo=tailscale&logoColor=white" />
+  </p>
+
+  <p align='center'>
+    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+    <img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white" />
+    <img src="https://img.shields.io/badge/Mudlet-4.17+-blue?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/Obsidian-483699?style=for-the-badge&logo=obsidian&logoColor=white" />
     <img src="https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" />
-    <img src="https://img.shields.io/badge/Gimp-657D8B?style=for-the-badge&logo=gimp&logoColor=FFFFFF" />
-    <img src="https://img.shields.io/badge/Inkscape-e0e0e0?style=for-the-badge&logo=inkscape&logoColor=080A13" />
-    <img src="https://img.shields.io/badge/Audacity-0000CC?style=for-the-badge&logo=audacity&logoColor=white" />
-    <img src="https://img.shields.io/badge/Spotify-1ED760?&style=for-the-badge&logo=spotify&logoColor=white" />
   </p>
 
 </h2>
   
 <p align='center'>
-  🔭 I’m currently working on <a href="http://tavimud.org:4001">taviMUD</a>.</p>
+  🔭 I’m currently working on <a href="https://github.com/iLPdev/nfs"><b>NFS (NukeFire Script)</b></a> — modular cyberpunk GUI suite & tactical engine for Mudlet.<br/>
+  🤖 Developing & orchestrating local AI systems, homelab automation, and private LLM infrastructure.
+</p>
 <p align='center'>
-🌱 I’m currently learning:</p>
- <p align='center'>
-  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" /><br /><img src="https://img.shields.io/badge/Codecademy-FFF0E5?style=for-the-badge&logo=codecademy&logoColor=1F243A"> <img src="https://img.shields.io/badge/Freecodecamp-%23123.svg?&style=for-the-badge&logo=freecodecamp&logoColor=green">
-  </p>
+  🌱 Exploring modern Python systems architecture and agentic AI pipelines.
+</p>
 
 <p align='center'>
   📫 How to reach me: <a href='mailto:ian@ilpdev.com'>ian@ilpdev.com</a>
@@ -176,8 +189,9 @@
 
 | Name                 | Description                                          | Download |
 | -------------------- | ---------------------------------------------------- | -------- |
-| [Disclaim Archive](https://github.com/iLPdev/disclaim) | Humboldt County's Furious Alternative Trio  |  [![disclaim](https://img.shields.io/github/downloads/iLPdev/disclaim/total)](https://github.com/iLPdev/disclaim/releases/latest) |
-| [PRS](https://github.com/iLPdev/prs) | Procedural Realms Script for Mudlet  |  [![PRS](https://img.shields.io/github/downloads/iLPdev/prs/total)](https://github.com/iLPdev/disclaim/releases/latest) |  
+| [NFS](https://github.com/iLPdev/nfs) | Modular Cyberpunk GUI Suite & Tactical Engine for Mudlet | [![NFS](https://img.shields.io/github/downloads/iLPdev/nfs/total)](https://github.com/iLPdev/nfs/releases/latest) |
+| [PRS](https://github.com/iLPdev/prs) | Procedural Realms Script for Mudlet  |  [![PRS](https://img.shields.io/github/downloads/iLPdev/prs/total)](https://github.com/iLPdev/prs/releases/latest) |
+| [Disclaim Archive](https://github.com/iLPdev/disclaim) | Humboldt County's Furious Alternative Trio  |  [![disclaim](https://img.shields.io/github/downloads/iLPdev/disclaim/total)](https://github.com/iLPdev/disclaim/releases/latest) |  
 
 <!-- | Content Cell         | Content Cell                                       | link | -->
   
