@@ -54,7 +54,7 @@
   
 <p align='center'>
   🔭 I’m currently working on <a href="https://github.com/iLPdev/nfs"><b>NFS (NukeFire Script)</b></a> — modular cyberpunk GUI suite & tactical engine for Mudlet.<br/>
-  🧠 Engineering the <b>Clinical Compiler</b> — a zero-cloud, air-gapped local LLM clinical documentation architecture built on encrypted bare metal, engineered to exceed baseline HIPAA compliance for uncompromising patient privacy.<br/>
+  🧠 Engineering the <b>Clinical Compiler</b> — a zero-cloud, air-gapped local LLM clinical documentation architecture built on encrypted bare metal, engineered to exceed baseline HIPAA compliance for uncompromising patient privacy and clinical ethics.<br/>
   🔍 Developing programmatic <b>Technical & Local SEO</b> tooling — crawler automation, Moz/NAP verification engines, and structured data validation.<br/>
   🤖 Orchestrating private homelab automation, agentic workflows, and local LLM infrastructure.
 </p>
@@ -84,13 +84,13 @@
 
 - 👨‍💻 **Wordpress Astra Developer**\
 📆 2020 - present\
-📍 **iLP development** - NV, USA
+📍 **iLP development** - NV & OR, USA
 
 <img align="right" src="https://img.shields.io/badge/lua-%232C2D72.svg?logo=lua&logoColor=white" />
   
 - 👨‍💻 **Mudlet Package Developer**\
 📆 2020 - present\
-📍 **discMapper** & **Procedural Realms Script** - NV, USA 
+📍 **NFS**, **discMapper** & **Procedural Realms Script** - NV & OR, USA 
 
 <img align="right" src="https://img.shields.io/badge/php-%23777BB4.svg?logo=php&logoColor=white" />
 <img align="right" src="https://img.shields.io/badge/html5-E34F26?logo=html5&logoColor=white" />
