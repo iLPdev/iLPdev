@@ -8,12 +8,13 @@
 ▐█▌▐█▌▐▌▐█▪·•    ██. ██ ▐█▄▄▌ ███ ▐█▄▄▌▐█▌▐▌▐█▌.▐▌▐█▪·•██ ██▌▐█▌▐█▄▄▌██▐█▌ ▐█▌·
 ▀▀▀.▀▀▀ .▀       ▀▀▀▀▀•  ▀▀▀ . ▀   ▀▀▀ .▀▀▀  ▀█▄▀▪.▀   ▀▀  █▪▀▀▀ ▀▀▀ ▀▀ █▪ ▀▀▀ 
 ```
-<h1 align='center'>
-  Hi there 👋 I'm Ian 👨‍💻 
-</h1>
+<h2 align='center'>
+  Ian
+</h2>
 
 <p align='center'>
-  inveterate tinkerer
+  <code>ian@adler:~$ ./whoami</code><br/>
+  <i>breaking hardware borders and writing unapproved code since 1984.</i>
 </p>
   
 <p align='center'>
@@ -38,11 +39,11 @@
 | **Languages & Tools** | <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white" /> <img src="https://img.shields.io/badge/Technical%20SEO-34A853?style=flat-square&logo=google&logoColor=white" /> <img src="https://img.shields.io/badge/Mudlet-4.17+-blue?style=flat-square" /> <img src="https://img.shields.io/badge/Obsidian-483699?style=flat-square&logo=obsidian&logoColor=white" /> <img src="https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=flat-square&logo=visual%20studio%20code&logoColor=white" /> |
 
 ### 🔭 Current Work & Focus
-- 🔭 **NFS (NukeFire Script)** — Modular cyberpunk GUI suite & tactical engine for Mudlet.
-- 🧠 **Clinical Compiler** — Zero-cloud, air-gapped local LLM compiler and offline RAG architecture built on encrypted bare metal for privacy-first sensitive document processing.
-- 🔍 **Technical & Local SEO** — Programmatic crawler automation, Moz/NAP verification engines, and structured data validation.
-- 🤖 **Private Homelab Systems** — Tailscale mesh architecture, local model serving (Ollama/Open WebUI), and agentic workflows (Hermes Agent).
-- 🌱 **Systems Architecture** — Modern Python systems programming and agentic AI pipelines.
+- 🔭 **NFS (NukeFire Script)** — Modular cyberpunk GUI suite & tactical engine for Mudlet. Headless automation and tactical HUDs for text-mode MUDs, because graphical MMOs peaked in 1997.
+- 🧠 **Clinical Compiler** — Zero-cloud, air-gapped local LLM compiler and offline RAG architecture built on encrypted bare metal for privacy-first sensitive document processing. Refusing to surrender cognitive data to third-party SaaS clouds.
+- 🔍 **Technical & Local SEO** — Programmatic crawler automation, Moz/NAP verification engines, and structured data validation. Algorithmic precision over marketing buzzwords.
+- 🤖 **Private Homelab Systems** — Tailscale mesh architecture, local model serving (Ollama/Open WebUI), and agentic workflows (Hermes Agent). Unapologetically cloud-averse computing on private silicon.
+- 🌱 **Systems Architecture** — Modern Python systems programming and agentic AI pipelines. Breaking limits and building tools that last.
 
 ### 📦 Featured Projects
 
@@ -103,10 +104,15 @@
 📆 2010 - 2013\
 📍 **iLP development** - NV, USA
   
+<img align="right" src="https://img.shields.io/badge/IRC-DALnet%20%7C%20IRC_Highway-blue.svg?style=flat-square" />
+<img align="right" src="https://img.shields.io/badge/Eggdrop-Tcl-purple.svg?style=flat-square" />
+
 - 👨‍💻 **Bot Net Administrator**\
 📆 2001 - 2003\
 📍 **Eggdrop** - DALnet / IRC Highway, IRC
   
+<img align="right" src="https://img.shields.io/badge/IRC-ChanOp-red.svg?style=flat-square" />
+
 - 👨‍💻 **Founder / SOp**\
 📆 2001 - 2003\
 📍 **HBO Original Series [HOS]** - DALnet / IRC Highway, IRC
@@ -133,20 +139,31 @@
 📆 1997 - 1999\
 📍 **Human Computer** - CA, USA
 
+<img align="right" src="https://img.shields.io/badge/Modem-14.4k_Baud-yellow.svg?style=flat-square" />
+<img align="right" src="https://img.shields.io/badge/ANSI.SYS-BBS-blue.svg?style=flat-square" />
+
 - 👨‍💻 **SysOp**\
 📆 1994 - 1996\
 📍 **Digital Buddha BBS** - CA, USA
   
+<img align="right" src="https://img.shields.io/badge/IRC-EFnet-blue.svg?style=flat-square" />
+<img align="right" src="https://img.shields.io/badge/ircII-Scripting-blueviolet.svg?style=flat-square" />
+
 - 👨‍💻 **ircII Bot Developer**\
 📆 1991 - 1993\
 📍 **LAVAtech** - EFnet, IRC
   
+<img align="right" src="https://img.shields.io/badge/Modem-2400_Baud-yellow.svg?style=flat-square" />
+<img align="right" src="https://img.shields.io/badge/PSTN-Dial--Up-darkgreen.svg?style=flat-square" />
+
 - 👨‍💻 **SysOp**\
 📆 1985 - 1989\
 📍 **Warez 'R' Us BBS** - CA, USA
 
-<img align="right" src="https://img.shields.io/badge/Commodore_64-0055A5.svg?logoColor=white" />
-<img align="right" src="https://img.shields.io/badge/MOS_6502-Assembly-orange.svg" />
+<img align="right" src="https://img.shields.io/badge/Commodore_64-0055A5.svg?style=flat-square&logoColor=white" />
+<img align="right" src="https://img.shields.io/badge/MOS_6502-Machine_Language-orange.svg?style=flat-square" />
+<img align="right" src="https://img.shields.io/badge/VIC--II-Raster_IRQs-darkred.svg?style=flat-square" />
+<img align="right" src="https://img.shields.io/badge/SID_6581-Sound-green.svg?style=flat-square" />
 
 - 👨‍💻 **Intro Programmer & Demoscene Developer**\
 📆 1984 - 1989\
@@ -156,59 +173,31 @@
 </details>
 
 <details>
-  <summary><b>🌐 Affiliations</b></summary>
+  <summary><b>🌐 Scene Affiliations & Greets (.NFO)</b></summary>
   <br/>
 
-<a href="https://csdb.dk/scener/?id=6878">CSDb Profile</a>
+<a href="https://csdb.dk/scener/?id=6878">CSDb Profile [Handle: Grinder]</a>
   
-- **HBO Original Series** (HOS)
-- **The Eternal Force** (TEF)
-- **Weird Hell-Bent Operators** (WHO)
-- **World Pirate Leaque** (WPL)
+- **HBO Original Series** (HOS) — DALnet / IRC Highway
+- **The Eternal Force** (TEF) — C64 Scene
+- **Weird Hell-Bent Operators** (WHO) — C64 Scene
+- **World Pirate League** (WPL) — C64 Scene
+
+```text
+┌────────────────────────────────────────────────────────────────────────┐
+│ GREETS: To all 6502 machine language coders, SysOps, and EFnet ops.    │
+└────────────────────────────────────────────────────────────────────────┘
+```
 
 </details>
-  
-<!--## Skills
-
-<img align="right" src="https://img.shields.io/badge/(My)SQL-4479A1?logo=mysql&logoColor=white" />
-<img align="right" src="https://img.shields.io/badge/BASH-4EAA25?logo=gnu-bash&logoColor=white" />
-<img align="right" src="https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white" />
-<img align="right" src="https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white" />
-<img align="right" src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" />
-<img align="right" src="https://img.shields.io/badge/C Sharp-239120?logo=c-sharp&logoColor=white" />
-<img align="right" src="https://img.shields.io/badge/C++-00599C?logo=c%2B%2B&logoColor=white" />
-<img align="right" src="https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=white" />
-
-**Programming**
-
-<img align="right" src="https://img.shields.io/badge/Arch-1793D1?logo=arch-linux&logoColor=white" />
-<img align="right" src="https://img.shields.io/badge/Fedora-294172?logo=fedora&logoColor=white" />
-<img align="right" src="https://img.shields.io/badge/Debian-A81D33?logo=debian&logoColor=white" />
-<img align="right" src="https://img.shields.io/badge/Ubuntu-E95420?logo=ubuntu&logoColor=white" />
-<img align="right" src="https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white" />
-
-**Operating Systems**
-
--->
 
 ---
 
+```
++++ATH0
+NO CARRIER
+```
+
 <p align="center">
-  📫 <b>Reach Out:</b> <a href="mailto:ian@ilpdev.com">ian@ilpdev.com</a>
+  📫 <b>Connect:</b> <a href="mailto:ian@ilpdev.com">ian@ilpdev.com</a> &nbsp;|&nbsp; <code>PGP fingerprint on request</code>
 </p>
-  
-
-<!--
-**iLPdev/iLPdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
