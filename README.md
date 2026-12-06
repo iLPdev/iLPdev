@@ -12,7 +12,6 @@
 
 <p align='center'>
   <code>ian@adler:~$ ./whoami</code><br/>
-  <b>sysop // demoscener // inveterate tinkerer</b><br/>
   <i>breaking hardware borders and writing unapproved code since 1984.</i>
 </p>
   
@@ -104,9 +103,8 @@
   
 - 👨‍💻 **concrete5 Developer**\
 📆 2010 - 2013\
-📍 **iLP development** - NV, USA\
-*MVC architecture, custom block types & dashboard controllers, database schema abstraction, and server-level caching layers.*
-  
+📍 **iLP development** - NV, USA
+
 <img align="right" src="https://img.shields.io/badge/IRC-DALnet%20%7C%20IRC_Highway-blue.svg?style=flat-square" />
 <img align="right" src="https://img.shields.io/badge/Eggdrop-Tcl-purple.svg?style=flat-square" />
 
@@ -134,7 +132,7 @@
 - 👨‍💻 **Administrator**\
 📆 1998 - 1999\
 📍 **InlandData ISP** - CA, USA\
-*Red Hat Linux server administration, Apache, BIND DNS, Sendmail/POP3, MS SQL Server integration, and 56k dial-in access server terminal maintenance.*
+*Red Hat Linux server administration, Apache web hosting, user account & email configuration, SQL database support, and 56k dial-in terminal server access.*
   
 <img align="right" src="https://img.shields.io/badge/intel-pentium.svg?style=flat-square&logo=intel&logoColor=white" />
 <img align="right" src="https://img.shields.io/badge/Windows%2098-E34F26?style=flat-square&logo=windows95&logoColor=white" />
