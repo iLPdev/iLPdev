@@ -20,51 +20,42 @@
   <a href="#"><img src="https://github-readme-stats-fast.vercel.app/api?username=iLPdev&theme=blue-green" width="300"></a><a href="#"><img src="https://github-readme-streak-stats.herokuapp.com/?user=iLPdev&theme=blue-green" width="300"></a>
 </p>
 
-<h2 align='center'>
+### 🖥️ Systems & Hardware
 
-  💻 My Workspace & Systems<br/><br/>
-  <img src="https://img.shields.io/badge/Adler-Kubuntu-0078D6?style=for-the-badge&logo=kubuntu&logoColor=white" />
-  <img src="https://img.shields.io/badge/Intel%20Core%20i9--14900F-0071C5?style=for-the-badge&logo=intel&logoColor=white" />
-  <img src="https://img.shields.io/badge/RAM-32GB-0071C5?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/RTX%205070%20Ti%20(16GB)-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />
-  
-  <p align='center'>
-    <img src="https://img.shields.io/badge/ThinkPad%20X1%20Carbon%20(freud)-Kubuntu-E95420?style=for-the-badge&logo=lenovo&logoColor=white" />
-    <img src="https://img.shields.io/badge/Surface%20Pro%20(bion)-Windows%2011-0078D4?style=for-the-badge&logo=windows11&logoColor=white" />
-  </p>
+**Host Workstation (`adler`)**  
+<img src="https://img.shields.io/badge/Adler-Kubuntu-0078D6?style=for-the-badge&logo=kubuntu&logoColor=white" />
+<img src="https://img.shields.io/badge/Intel%20Core%20i9--14900F-0071C5?style=for-the-badge&logo=intel&logoColor=white" />
+<img src="https://img.shields.io/badge/RAM-32GB-0071C5?style=for-the-badge" />
+<img src="https://img.shields.io/badge/RTX%205070%20Ti%20(16GB)-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />
 
-  <p align='center'>
-    <img src="https://img.shields.io/badge/Open%20WebUI-D97706?style=for-the-badge&logo=openai&logoColor=white" />
-    <img src="https://img.shields.io/badge/Ollama-black?style=for-the-badge&logo=ollama&logoColor=white" />
-    <img src="https://img.shields.io/badge/Hermes%20Agent-4B0082?style=for-the-badge" />
-    <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-    <img src="https://img.shields.io/badge/Tailscale-24292E?style=for-the-badge&logo=tailscale&logoColor=white" />
-  </p>
+**Client Nodes**  
+<img src="https://img.shields.io/badge/ThinkPad%20X1%20Carbon%20(freud)-Kubuntu-E95420?style=for-the-badge&logo=lenovo&logoColor=white" />
+<img src="https://img.shields.io/badge/Surface%20Pro%20(bion)-Windows%2011-0078D4?style=for-the-badge&logo=windows11&logoColor=white" />
 
-  <p align='center'>
-    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-    <img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white" />
-    <img src="https://img.shields.io/badge/Technical%20SEO-34A853?style=for-the-badge&logo=google&logoColor=white" />
-    <img src="https://img.shields.io/badge/Mudlet-4.17+-blue?style=for-the-badge" />
-    <img src="https://img.shields.io/badge/Obsidian-483699?style=for-the-badge&logo=obsidian&logoColor=white" />
-    <img src="https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" />
-  </p>
+### 🤖 Local AI & Homelab Infrastructure
+<img src="https://img.shields.io/badge/Open%20WebUI-D97706?style=for-the-badge&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/Ollama-black?style=for-the-badge&logo=ollama&logoColor=white" />
+<img src="https://img.shields.io/badge/Hermes%20Agent-4B0082?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/Tailscale-24292E?style=for-the-badge&logo=tailscale&logoColor=white" />
 
-</h2>
-  
-<p align='center'>
-  🔭 I’m currently working on <a href="https://github.com/iLPdev/nfs"><b>NFS (NukeFire Script)</b></a> — modular cyberpunk GUI suite & tactical engine for Mudlet.<br/>
-  🧠 Engineering the <b>Clinical Compiler</b> — a zero-cloud, air-gapped local LLM clinical documentation architecture built on encrypted bare metal, engineered to exceed baseline HIPAA compliance for uncompromising patient privacy and clinical ethics.<br/>
-  🔍 Developing programmatic <b>Technical & Local SEO</b> tooling — crawler automation, Moz/NAP verification engines, and structured data validation.<br/>
-  🤖 Orchestrating private homelab automation, agentic workflows, and local LLM infrastructure.
-</p>
-<p align='center'>
-  🌱 Exploring modern Python systems architecture and agentic AI pipelines.
-</p>
+### 🛠️ Languages & Development Tools
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white" />
+<img src="https://img.shields.io/badge/Technical%20SEO-34A853?style=for-the-badge&logo=google&logoColor=white" />
+<img src="https://img.shields.io/badge/Mudlet-4.17+-blue?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Obsidian-483699?style=for-the-badge&logo=obsidian&logoColor=white" />
+<img src="https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" />
 
-<p align='center'>
-  📫 How to reach me: <a href='mailto:ian@ilpdev.com'>ian@ilpdev.com</a>
-</p>
+### 🔭 Current Work & Focus
+- 🔭 **[NFS (NukeFire Script)](https://github.com/iLPdev/nfs)** — Modular cyberpunk GUI suite & tactical engine for Mudlet.
+- 🧠 **Clinical Compiler** — Zero-cloud, air-gapped local LLM compiler and offline RAG architecture built on encrypted bare metal for privacy-first sensitive document processing.
+- 🔍 **Technical & Local SEO** — Programmatic crawler automation, Moz/NAP verification engines, and structured data validation.
+- 🤖 **Private Homelab Systems** — Tailscale mesh architecture, local model serving (Ollama/Open WebUI), and agentic workflows (Hermes Agent).
+- 🌱 **Systems Architecture** — Modern Python systems programming and agentic AI pipelines.
+
+### 📫 Reach Out
+- Email: [ian@ilpdev.com](mailto:ian@ilpdev.com)
 
 <details>
   <summary>📃 IT Resume</summary>
