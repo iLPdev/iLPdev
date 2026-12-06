@@ -29,7 +29,7 @@
   <img src="https://img.shields.io/badge/RTX%205070%20Ti%20(16GB)-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />
   
   <p align='center'>
-    <img src="https://img.shields.io/badge/ThinkPad%20X1%20Carbon-Kubuntu-E95420?style=for-the-badge&logo=lenovo&logoColor=white" />
+    <img src="https://img.shields.io/badge/ThinkPad%20X1%20Carbon%20(freud)-Kubuntu-E95420?style=for-the-badge&logo=lenovo&logoColor=white" />
     <img src="https://img.shields.io/badge/Surface%20Pro%20(bion)-Windows%2011-0078D4?style=for-the-badge&logo=windows11&logoColor=white" />
   </p>
 
