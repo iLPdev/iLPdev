@@ -161,6 +161,15 @@
 📆 1985 - 1989\
 📍 **Warez 'R' Us BBS** - CA, USA
 
+<img align="right" src="https://img.shields.io/badge/PSTN-In--Band_Signaling-orange.svg?style=flat-square" />
+<img align="right" src="https://img.shields.io/badge/2600_Hz-MF_Trunking-blue.svg?style=flat-square" />
+<img align="right" src="https://img.shields.io/badge/PBX-DISA_Routing-purple.svg?style=flat-square" />
+
+- 👨‍💻 **Telecommunications & PSTN Systems Explorer**\
+📆 1984 - 1990\
+📍 **Public Switched Telephone Network (PSTN)** - CA, USA\
+*Deep dive into pre-SS7 analog network architecture: acoustic in-band signaling (SF/MF 2600 Hz trunk supervision), Central Office routing (1ESS/5ESS), PBX/DISA loop architecture, carrier access codes, and human-layer protocol exploration.*
+
 <img align="right" src="https://img.shields.io/badge/Commodore_64-0055A5.svg?style=flat-square&logoColor=white" />
 <img align="right" src="https://img.shields.io/badge/MOS_6502-Machine_Language-orange.svg?style=flat-square" />
 <img align="right" src="https://img.shields.io/badge/VIC--II-Raster_IRQs-darkred.svg?style=flat-square" />
@@ -186,7 +195,7 @@
 
 ```text
 ┌────────────────────────────────────────────────────────────────────────┐
-│ GREETS: To all 6502 machine language coders, SysOps, and EFnet ops.    │
+│ GREETS: To all 6502 coders, SysOps, 2600Hz operators, and EFnet ops.   │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
