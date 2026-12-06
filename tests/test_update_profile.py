@@ -2,56 +2,96 @@ import os
 import unittest
 import xml.etree.ElementTree as ET
 
-# We will import from scripts.update_profile
 import sys
 sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..")))
 
 from scripts.update_profile import (
-    generate_metrics_svg,
+    generate_stats_svg,
+    generate_streak_svg,
+    calculate_streaks,
     format_event,
+    filter_and_format_events,
     update_readme_content,
 )
 
 
 class TestProfileUpdater(unittest.TestCase):
-    def setUp(self):
-        self.mock_user = {
-            "login": "iLPdev",
-            "name": "iLPdev",
-            "public_repos": 13,
-            "followers": 5,
-            "created_at": "2012-02-15T00:00:00Z",
-        }
-        self.mock_repos = [
-            {"name": "discMapper", "stargazers_count": 8, "language": "Lua", "fork": False},
-            {"name": "prs", "stargazers_count": 0, "language": "Lua", "fork": False},
-            {"name": "disclaim", "stargazers_count": 1, "language": "PHP", "fork": False},
-            {"name": "python-tool", "stargazers_count": 2, "language": "Python", "fork": False},
+    def test_calculate_streaks(self):
+        # 5 days: Day 1 (1), Day 2 (2), Day 3 (0), Day 4 (3), Day 5 (1)
+        days = [
+            {"date": "2026-11-26", "contributionCount": 1},
+            {"date": "2026-11-27", "contributionCount": 2},
+            {"date": "2026-11-28", "contributionCount": 0},
+            {"date": "2026-11-29", "contributionCount": 3},
+            {"date": "2026-11-30", "contributionCount": 1},
         ]
+        total, current, longest, date_range = calculate_streaks(days)
+        self.assertEqual(total, 7)
+        self.assertEqual(current, 2)
+        self.assertEqual(longest, 2)
+        self.assertEqual(date_range, "Nov 26, 2026 - Nov 30, 2026")
 
-    def test_generate_metrics_svg_valid_xml(self):
-        svg_content = generate_metrics_svg(self.mock_user, self.mock_repos)
+    def test_generate_stats_svg_valid_xml(self):
+        stats = {
+            "login": "iLPdev",
+            "stars": 20,
+            "commits": 52,
+            "prs": 3,
+            "issues": 0,
+            "contributed_to": 4,
+        }
+        svg_content = generate_stats_svg(stats)
         self.assertIn("<svg", svg_content)
         self.assertIn("</svg>", svg_content)
         self.assertIn("Total Stars", svg_content)
-        self.assertIn("11", svg_content)  # 8 + 0 + 1 + 2 = 11 stars
-        self.assertIn("Lua", svg_content)
+        self.assertIn("20", svg_content)
+        self.assertIn("Total Commits", svg_content)
+        self.assertIn("52", svg_content)
 
-        # Verify it parses as well-formed XML
         root = ET.fromstring(svg_content)
         self.assertEqual(root.tag, "{http://www.w3.org/2000/svg}svg")
+        self.assertEqual(root.attrib.get("viewBox"), "0 0 450 195")
 
-    def test_format_push_event(self):
-        event = {
-            "type": "PushEvent",
-            "repo": {"name": "iLPdev/prs", "url": "https://api.github.com/repos/iLPdev/prs"},
-            "payload": {"ref": "refs/heads/main"},
-            "created_at": "2026-11-30T01:33:02Z",
+    def test_generate_streak_svg_valid_xml(self):
+        streak_data = {
+            "total_contributions": 78,
+            "current_streak": 5,
+            "longest_streak": 14,
+            "date_range": "Jan 1 - Dec 5",
         }
-        formatted = format_event(event)
-        self.assertIn("iLPdev/prs", formatted)
-        self.assertIn("main", formatted)
-        self.assertIn("2026-11-30", formatted)
+        svg_content = generate_streak_svg(streak_data)
+        self.assertIn("<svg", svg_content)
+        self.assertIn("</svg>", svg_content)
+        self.assertIn("Total Contributions", svg_content)
+        self.assertIn("78", svg_content)
+        self.assertIn("Current Streak", svg_content)
+        self.assertIn("5 days", svg_content)
+        self.assertIn("Longest Streak", svg_content)
+        self.assertIn("14 days", svg_content)
+
+        root = ET.fromstring(svg_content)
+        self.assertEqual(root.tag, "{http://www.w3.org/2000/svg}svg")
+        self.assertEqual(root.attrib.get("viewBox"), "0 0 495 195")
+
+    def test_filter_and_format_events_deduplication(self):
+        # Two events on same day for same repo: PullRequestEvent should beat PushEvent
+        events = [
+            {
+                "type": "PushEvent",
+                "repo": {"name": "iLPdev/prs"},
+                "payload": {"ref": "refs/heads/main"},
+                "created_at": "2026-11-30T01:30:00Z",
+            },
+            {
+                "type": "PullRequestEvent",
+                "repo": {"name": "iLPdev/prs"},
+                "payload": {"action": "merged", "pull_request": {"title": "Update tactical GUI", "html_url": "https://github.com/iLPdev/prs/pull/151"}},
+                "created_at": "2026-11-30T01:33:00Z",
+            },
+        ]
+        bullets = filter_and_format_events(events, limit=5)
+        self.assertEqual(len(bullets), 1)
+        self.assertIn("Merged PR", bullets[0])
 
     def test_update_readme_content(self):
         original_readme = """# Profile

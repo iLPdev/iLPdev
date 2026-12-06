@@ -17,8 +17,15 @@
 </p>
   
 <p align='center'>
-  <img src="./assets/github-metrics.svg" alt="GitHub Overview Metrics" width="800">
+  <img src="./assets/metrics-stats.svg" height="160" alt="GitHub Stats">
+  <img src="./assets/metrics-streak.svg" height="160" alt="Contribution Streak">
 </p>
+
+### ⚡ Recent Activity
+
+<!-- RECENT_ACTIVITY:START -->
+- 🔀 Reopened PR [`PR #151`](https://github.com/iLPdev/prs) in [`iLPdev/prs`](https://github.com/iLPdev/prs) — *2026-11-30*
+<!-- RECENT_ACTIVITY:END -->
 
 ### 💻 Systems & Stack
 
@@ -35,14 +42,6 @@
 - 🔍 **Technical & Local SEO** — Programmatic crawler automation, Moz/NAP verification engines, and structured data validation.
 - 🤖 **Private Homelab Systems** — Tailscale mesh architecture, local model serving (Ollama/Open WebUI), and agentic workflows (Hermes Agent).
 - 🌱 **Systems Architecture** — Modern Python systems programming and agentic AI pipelines.
-
-### ⚡ Recent Activity
-
-<!-- RECENT_ACTIVITY:START -->
-- 🔨 Pushed to [`iLPdev/prs`](https://github.com/iLPdev/prs) (`main`) — *2026-11-30*
-- 🔀 Reopened PR [`PR #151`](https://github.com/iLPdev/prs) in [`iLPdev/prs`](https://github.com/iLPdev/prs) — *2026-11-30*
-- 📌 Activity in [`iLPdev/prs`](https://github.com/iLPdev/prs) — *2026-11-30*
-<!-- RECENT_ACTIVITY:END -->
 
 ### 📦 Featured Projects
 

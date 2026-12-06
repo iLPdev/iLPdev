@@ -17,17 +17,17 @@ echo "==> [3/4] Testing profile updater execution..."
 python3 scripts/update_profile.py
 echo "✓ Execution completed."
 
-echo "==> [4/4] Validating generated SVG..."
+echo "==> [4/4] Validating generated SVGs..."
 python3 -c "
 import xml.etree.ElementTree as ET
 import os
 
-svg_path = 'assets/github-metrics.svg'
-assert os.path.exists(svg_path), f'Missing {svg_path}'
-tree = ET.parse(svg_path)
-root = tree.getroot()
-assert root.tag == '{http://www.w3.org/2000/svg}svg', 'Invalid root tag'
-print('✓ Valid SVG XML generated at ' + svg_path)
+for fname in ['assets/metrics-stats.svg', 'assets/metrics-streak.svg']:
+    assert os.path.exists(fname), f'Missing {fname}'
+    tree = ET.parse(fname)
+    root = tree.getroot()
+    assert root.tag == '{http://www.w3.org/2000/svg}svg', f'Invalid root tag in {fname}'
+    print(f'✓ Valid SVG XML generated at {fname}')
 "
 
 echo "==> All verification gates passed successfully!"
