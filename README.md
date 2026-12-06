@@ -24,6 +24,7 @@
 ### ⚡ Recent Activity
 
 <!-- RECENT_ACTIVITY:START -->
+- 🔨 Pushed to [`iLPdev/iLPdev`](https://github.com/iLPdev/iLPdev) (`master`) — *2026-12-06*
 - 🔀 Reopened PR [`PR #151`](https://github.com/iLPdev/prs) in [`iLPdev/prs`](https://github.com/iLPdev/prs) — *2026-11-30*
 <!-- RECENT_ACTIVITY:END -->
 
@@ -143,6 +144,14 @@
 - 👨‍💻 **SysOp**\
 📆 1985 - 1989\
 📍 **Warez 'R' Us BBS** - CA, USA
+
+<img align="right" src="https://img.shields.io/badge/Commodore_64-0055A5.svg?logoColor=white" />
+<img align="right" src="https://img.shields.io/badge/MOS_6502-Assembly-orange.svg" />
+
+- 👨‍💻 **Intro Programmer & Demoscene Developer**\
+📆 1984 - 1989\
+📍 **International C64 Scene** - CA, USA\
+*Self-taught 6502 Machine Language (post-BASIC & Logo) authoring release and import intros: VIC-II cycle-exact border opening, smooth scrollers, multiplexed bouncing sprites, extracted SID music, international greets, group credits, and dial-in BBS promotion.*
 
 </details>
 
