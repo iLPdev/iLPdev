@@ -20,32 +20,14 @@
   <a href="#"><img src="https://github-readme-stats-fast.vercel.app/api?username=iLPdev&theme=blue-green" width="300"></a><a href="#"><img src="https://github-readme-streak-stats.herokuapp.com/?user=iLPdev&theme=blue-green" width="300"></a>
 </p>
 
-### 🖥️ Systems & Hardware
+### 💻 Systems & Stack
 
-**Host Workstation (`adler`)**  
-<img src="https://img.shields.io/badge/Adler-Kubuntu-0078D6?style=for-the-badge&logo=kubuntu&logoColor=white" />
-<img src="https://img.shields.io/badge/Intel%20Core%20i9--14900F-0071C5?style=for-the-badge&logo=intel&logoColor=white" />
-<img src="https://img.shields.io/badge/RAM-32GB-0071C5?style=for-the-badge" />
-<img src="https://img.shields.io/badge/RTX%205070%20Ti%20(16GB)-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />
-
-**Client Nodes**  
-<img src="https://img.shields.io/badge/ThinkPad%20X1%20Carbon%20(freud)-Kubuntu-E95420?style=for-the-badge&logo=lenovo&logoColor=white" />
-<img src="https://img.shields.io/badge/Surface%20Pro%20(bion)-Windows%2011-0078D4?style=for-the-badge&logo=windows11&logoColor=white" />
-
-### 🤖 Local AI & Homelab Infrastructure
-<img src="https://img.shields.io/badge/Open%20WebUI-D97706?style=for-the-badge&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/Ollama-black?style=for-the-badge&logo=ollama&logoColor=white" />
-<img src="https://img.shields.io/badge/Hermes%20Agent-4B0082?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/Tailscale-24292E?style=for-the-badge&logo=tailscale&logoColor=white" />
-
-### 🛠️ Languages & Development Tools
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white" />
-<img src="https://img.shields.io/badge/Technical%20SEO-34A853?style=for-the-badge&logo=google&logoColor=white" />
-<img src="https://img.shields.io/badge/Mudlet-4.17+-blue?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Obsidian-483699?style=for-the-badge&logo=obsidian&logoColor=white" />
-<img src="https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" />
+| Area | Technologies & Specifications |
+| :--- | :--- |
+| **Host Workstation (`adler`)** | <img src="https://img.shields.io/badge/Adler-Kubuntu-0078D6?style=flat-square&logo=kubuntu&logoColor=white" /> <img src="https://img.shields.io/badge/Intel%20Core%20i9--14900F-0071C5?style=flat-square&logo=intel&logoColor=white" /> <img src="https://img.shields.io/badge/RAM-32GB-0071C5?style=flat-square" /> <img src="https://img.shields.io/badge/RTX%205070%20Ti%20(16GB)-76B900?style=flat-square&logo=nvidia&logoColor=white" /> |
+| **Client Nodes** | <img src="https://img.shields.io/badge/ThinkPad%20X1%20Carbon%20(freud)-Kubuntu-E95420?style=flat-square&logo=lenovo&logoColor=white" /> <img src="https://img.shields.io/badge/Surface%20Pro%20(bion)-Windows%2011-0078D4?style=flat-square&logo=windows11&logoColor=white" /> |
+| **Local AI & Homelab** | <img src="https://img.shields.io/badge/Open%20WebUI-D97706?style=flat-square&logo=openai&logoColor=white" /> <img src="https://img.shields.io/badge/Ollama-black?style=flat-square&logo=ollama&logoColor=white" /> <img src="https://img.shields.io/badge/Hermes%20Agent-4B0082?style=flat-square" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" /> <img src="https://img.shields.io/badge/Tailscale-24292E?style=flat-square&logo=tailscale&logoColor=white" /> |
+| **Languages & Tools** | <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white" /> <img src="https://img.shields.io/badge/Technical%20SEO-34A853?style=flat-square&logo=google&logoColor=white" /> <img src="https://img.shields.io/badge/Mudlet-4.17+-blue?style=flat-square" /> <img src="https://img.shields.io/badge/Obsidian-483699?style=flat-square&logo=obsidian&logoColor=white" /> <img src="https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=flat-square&logo=visual%20studio%20code&logoColor=white" /> |
 
 ### 🔭 Current Work & Focus
 - 🔭 **[NFS (NukeFire Script)](https://github.com/iLPdev/nfs)** — Modular cyberpunk GUI suite & tactical engine for Mudlet.
