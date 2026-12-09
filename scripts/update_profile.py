@@ -439,7 +439,7 @@ def run(username=DEFAULT_USER):
 
     # 1. Fetch full-history streak SVG (contains 1,909 total contributions & 35-day longest streak)
     print(f"[INFO] Fetching full-history streak card for {username}...")
-    remote_streak = fetch_remote_svg(f"https://github-readme-streak-stats.herokuapp.com/?user={username}&theme=blue-green")
+    remote_streak = fetch_remote_svg(f"https://github-readme-streak-stats.herokuapp.com/?user={username}&theme=blue-green&timezone=America/Los_Angeles")
 
     if remote_streak:
         streak_svg = remote_streak
