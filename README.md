@@ -26,10 +26,10 @@
 
 <!-- RECENT_ACTIVITY:START -->
 - 🚀 Published release [`v0.3.0-alpha`](https://github.com/iLPdev/nowplaying/releases/tag/v0.3.0-alpha) on [`iLPdev/nowplaying`](https://github.com/iLPdev/nowplaying) — *2026-12-19*
+- 🔨 Pushed to **NFS (NukeFire Script)** (`main`) — *2026-12-18*
 - 🔨 Pushed to [`iLPdev/iLPdev`](https://github.com/iLPdev/iLPdev) (`master`) — *2026-12-16*
-- 🔨 Pushed to **NFS (NukeFire Script)** (`main`) — *2026-12-16*
-- 🔨 Pushed to **NFS (NukeFire Script)** (`main`) — *2026-12-15*
 - 🔨 Pushed to [`iLPdev/iLPdev`](https://github.com/iLPdev/iLPdev) (`master`) — *2026-12-14*
+- 🔨 Pushed to [`iLPdev/iLPdev`](https://github.com/iLPdev/iLPdev) (`master`) — *2026-12-13*
 <!-- RECENT_ACTIVITY:END -->
 
 ### 💻 Systems & Stack
