@@ -26,8 +26,6 @@
 
 <!-- RECENT_ACTIVITY:START -->
 - 🚀 Published release [`v0.3.1-alpha`](https://github.com/iLPdev/nowplaying/releases/tag/v0.3.1-alpha) on [`iLPdev/nowplaying`](https://github.com/iLPdev/nowplaying) — *2026-12-19*
-- 🔨 Pushed to [`iLPdev/nowplaying`](https://github.com/iLPdev/nowplaying) (`main`) — *2026-12-18*
-- 🔨 Pushed to [`iLPdev/iLPdev`](https://github.com/iLPdev/iLPdev) (`master`) — *2026-12-18*
 - 🔨 Pushed to **NFS (NukeFire Script)** (`main`) — *2026-12-18*
 <!-- RECENT_ACTIVITY:END -->
 
