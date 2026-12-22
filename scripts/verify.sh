@@ -10,7 +10,15 @@ python3 -m py_compile tests/test_update_profile.py
 echo "✓ Python syntax OK."
 
 echo "==> [2/4] Running automated test suite..."
-python3 -m unittest discover -s tests -v
+TEST_LOG="$(mktemp)"
+python3 -m unittest discover -s tests -v 2>&1 | tee "$TEST_LOG"
+if grep -qE "skipped=[1-9]" "$TEST_LOG"; then
+    echo "ERROR: Test suite silently skipped tests — silent skips are forbidden." >&2
+    echo "       Declare test dependencies in requirements-dev.txt, install them, and re-run." >&2
+    rm -f "$TEST_LOG"
+    exit 1
+fi
+rm -f "$TEST_LOG"
 echo "✓ Unit tests passed."
 
 echo "==> [3/4] Testing profile updater execution..."
