@@ -25,10 +25,9 @@
 ### ⚡ Recent Activity
 
 <!-- RECENT_ACTIVITY:START -->
-- 🔨 Pushed to **NFS (NukeFire Script)** (`main`) — *2026-12-22*
+- 🔀 Merged PR [`PR #26`](https://github.com/iLPdev/nowplaying) in [`iLPdev/nowplaying`](https://github.com/iLPdev/nowplaying) — *2026-12-24*
 - 🔀 Merged PR [`PR #20`](https://github.com/iLPdev/nowplaying) in [`iLPdev/nowplaying`](https://github.com/iLPdev/nowplaying) — *2026-12-22*
-- 🔨 Pushed to [`iLPdev/nowplaying`](https://github.com/iLPdev/nowplaying) (`main`) — *2026-12-19*
-- 🔨 Pushed to [`iLPdev/nowplaying`](https://github.com/iLPdev/nowplaying) (`main`) — *2026-12-18*
+- 🔨 Pushed to **NFS (NukeFire Script)** (`main`) — *2026-12-22*
 <!-- RECENT_ACTIVITY:END -->
 
 ### 💻 Systems & Stack
