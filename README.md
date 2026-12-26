@@ -25,10 +25,9 @@
 ### ⚡ Recent Activity
 
 <!-- RECENT_ACTIVITY:START -->
+- 🔨 Pushed to **NFS (NukeFire Script)** (`main`) — *2026-12-26*
 - 🚀 Published release [`v0.3.4-alpha`](https://github.com/iLPdev/nowplaying/releases/tag/v0.3.4-alpha) on [`iLPdev/nowplaying`](https://github.com/iLPdev/nowplaying) — *2026-12-25*
-- 🏷️ Created branch `fix/lb-http-error-surface` in [`iLPdev/nowplaying`](https://github.com/iLPdev/nowplaying) — *2026-12-24*
-- 🔨 Pushed to **NFS (NukeFire Script)** (`main`) — *2026-12-24*
-- 🔨 Pushed to **NFS (NukeFire Script)** (`main`) — *2026-12-22*
+- 🏷️ Created branch `docs/close-criterion-3` in [`iLPdev/nowplaying`](https://github.com/iLPdev/nowplaying) — *2026-12-24*
 <!-- RECENT_ACTIVITY:END -->
 
 ### 💻 Systems & Stack
