@@ -25,8 +25,8 @@
 ### ⚡ Recent Activity
 
 <!-- RECENT_ACTIVITY:START -->
-- 🔀 Merged PR [`PR #28`](https://github.com/iLPdev/nowplaying) in [`iLPdev/nowplaying`](https://github.com/iLPdev/nowplaying) — *2026-12-25*
-- 🔀 Merged PR [`PR #26`](https://github.com/iLPdev/nowplaying) in [`iLPdev/nowplaying`](https://github.com/iLPdev/nowplaying) — *2026-12-24*
+- 🚀 Published release [`v0.3.4-alpha`](https://github.com/iLPdev/nowplaying/releases/tag/v0.3.4-alpha) on [`iLPdev/nowplaying`](https://github.com/iLPdev/nowplaying) — *2026-12-25*
+- 🏷️ Created branch `fix/lb-http-error-surface` in [`iLPdev/nowplaying`](https://github.com/iLPdev/nowplaying) — *2026-12-24*
 - 🔨 Pushed to **NFS (NukeFire Script)** (`main`) — *2026-12-24*
 - 🔨 Pushed to **NFS (NukeFire Script)** (`main`) — *2026-12-22*
 <!-- RECENT_ACTIVITY:END -->
