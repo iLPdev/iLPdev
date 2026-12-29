@@ -25,9 +25,9 @@
 ### ⚡ Recent Activity
 
 <!-- RECENT_ACTIVITY:START -->
+- 🔨 Pushed to **NFS (NukeFire Script)** (`main`) — *2026-12-29*
+- 🔨 Pushed to **NFS (NukeFire Script)** (`main`) — *2026-12-28*
 - 🚀 Published release [`v0.3.3-alpha`](https://github.com/iLPdev/nowplaying/releases/tag/v0.3.3-alpha) on [`iLPdev/nowplaying`](https://github.com/iLPdev/nowplaying) — *2026-12-28*
-- 🔨 Pushed to **NFS (NukeFire Script)** (`main`) — *2026-12-27*
-- 🔨 Pushed to [`iLPdev/nowplaying`](https://github.com/iLPdev/nowplaying) (`main`) — *2026-12-25*
 <!-- RECENT_ACTIVITY:END -->
 
 ### 💻 Systems & Stack
