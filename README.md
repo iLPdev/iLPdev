@@ -25,10 +25,9 @@
 ### ⚡ Recent Activity
 
 <!-- RECENT_ACTIVITY:START -->
-- 🔀 Merged PR [`PR #40`](https://github.com/iLPdev/nowplaying) in [`iLPdev/nowplaying`](https://github.com/iLPdev/nowplaying) — *2026-12-28*
+- 🚀 Published release [`v0.3.3-alpha`](https://github.com/iLPdev/nowplaying/releases/tag/v0.3.3-alpha) on [`iLPdev/nowplaying`](https://github.com/iLPdev/nowplaying) — *2026-12-28*
 - 🔨 Pushed to **NFS (NukeFire Script)** (`main`) — *2026-12-27*
 - 🔨 Pushed to [`iLPdev/nowplaying`](https://github.com/iLPdev/nowplaying) (`main`) — *2026-12-25*
-- 🏷️ Created branch `docs/close-criterion-3` in [`iLPdev/nowplaying`](https://github.com/iLPdev/nowplaying) — *2026-12-24*
 <!-- RECENT_ACTIVITY:END -->
 
 ### 💻 Systems & Stack
